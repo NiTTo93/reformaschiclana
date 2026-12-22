@@ -212,6 +212,7 @@ def footer():
     </div>
     <div class="site-footer-bottom">
       <p>© 2024 ChiclanaReformas. Todos los derechos reservados.</p>
+      <p class="credit-casasdigital" style="font-size:.78rem;opacity:.75;margin:8px 0 0">Diseño web y SEO por <a href="https://casasdigital.es/">Casas Digital</a></p>
       <p>Chiclana de la Frontera, Cádiz</p>
     </div>
   </div>
